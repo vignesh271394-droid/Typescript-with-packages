@@ -52,3 +52,9 @@ console.log("Highest Salary:", highestSalary);
 console.log("Q8.")
 let emp_count = emp_names.length;
 console.log("Number of employees:", emp_count);
+
+let fruits = ["Apple", "Banana"];
+
+fruits.splice(1, 0, "Orange");
+
+console.log(fruits);
